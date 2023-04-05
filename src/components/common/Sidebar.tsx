@@ -5,8 +5,17 @@ import sizeConfigs from "../../configs/sizeConfigs";
 import appRoutes from "../../routes/appRoutes";
 import SidebarItem from "./SidebarItem";
 import SidebarItemCollapse from "./SidebarItemCollapse";
+import "../../../src/utils/i18n"
+import { useTranslation } from 'react-i18next';
 
 const Sidebar = () => {
+
+  const { t, i18n } = useTranslation();
+
+  const changeLanguage = (language:any) => {
+    i18n.changeLanguage(language);
+  };
+
   return (
     <Drawer
       variant="permanent"
@@ -27,9 +36,14 @@ const Sidebar = () => {
           <Stack
             sx={{ width: "100%" }}
             direction="row"
-            justifyContent="center"
+            justifyContent="space-between"
+            alignItems= "center"
           >
             <Avatar src={assets.images.logo} />
+            <div>
+              <button onClick={() => changeLanguage("en")}>en</button>
+              <button onClick={() => changeLanguage("ua")}>ua</button>
+            </div>
           </Stack>
         </Toolbar>
         {appRoutes.map((route, index) => (

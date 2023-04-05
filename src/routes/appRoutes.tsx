@@ -1,3 +1,4 @@
+import i18next from "i18next";
 import { RouteType } from "./config";
 import SchoolOutlinedIcon from "@mui/icons-material/SchoolOutlined";
 import ScienceOutlinedIcon from "@mui/icons-material/ScienceOutlined";
@@ -20,6 +21,9 @@ import LibraryIndex from "../pages/Library/LibraryIndex";
 import DocumentPage from "../pages/Library/DocumentPage";
 import ThesisPage from "../pages/Library/ThesisPage";
 
+const learningProcessMenu = i18next.t("LearningProcess.MenuName")
+
+
 const appRoutes: RouteType[] = [
   {
     index: true,
@@ -31,7 +35,7 @@ const appRoutes: RouteType[] = [
     element: <LearningProcessLayout />,
     state: "learningProcess",
     sidebarProps: {
-      displayText: "Learning Process",
+      displayText: i18next.t("LearningProcess.MenuName"),
       icon: <SchoolOutlinedIcon />,
     },
     child: [
@@ -45,7 +49,7 @@ const appRoutes: RouteType[] = [
         element: <MarkPage />,
         state: "learningProcess.mark",
         sidebarProps: {
-          displayText: "Mark",
+          displayText: i18next.t("LearningProcess.Mark.MenuName"),
         },
       },
       {
@@ -155,5 +159,6 @@ const appRoutes: RouteType[] = [
     ],
   },
 ];
+
 
 export default appRoutes;

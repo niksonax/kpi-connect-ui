@@ -1,0 +1,87 @@
+{
+    "mainPage": {
+        "title" : "KPI connect",
+        "HomePage" : "HomePage"
+    },
+
+    "LearningProcess": {
+        "MenuName":"Learning Process",
+
+        "Mark" : {
+            "MenuName" : "Mark",
+            "Contant" : "MarkPage"
+        },
+
+        "Group" : {
+            "MenuName" : "Group",
+            "Contant" : "GroupPage"
+        },
+
+        "Subject" : {
+            "MenuName" : "Subject",
+            "Contant" : "SubjectPage"
+        },
+
+        "Syllabus" : {
+            "MenuName" : "Syllabus",
+            "Contant" : "SyllabusPage"
+        },
+
+        "LearningProcessIndex" : {
+            "MenuName" : "Learning Process Index",
+            "Contant" : "LearningProcessIndex"
+        }
+    },
+
+    "Science": {
+        "MenuName":"Science",
+        "ScientificProject" : {
+            "MenuName" : "Scientific Project",
+            "Contant" : "ScientificProjectPage"
+        },
+
+        "ScientificPublication" : {
+            "MenuName" : "Scientific Publication",
+            "Contant" : "ScientificPublicationPage"
+        },
+
+        "ScientometricIndicators" : {
+            "MenuName" : "Scientometric Indicators",
+            "Contant" : "ScientometricIndicatorsPage"
+        },
+
+        "PersonalScientometricIndicators" : {
+            "MenuName" : "Personal Scientometric Indicators",
+            "Contant" : "PersonalScientometricIndicatorsPage"
+        }
+    },
+
+    "Library": {
+        "MenuName":"Library",
+
+        "Document" : {
+            "MenuName" : "Document",
+            "Contant" : "DocumentPage"
+        },
+
+        "Thesis" : {
+            "MenuName" : "Thesis",
+            "Contant" : "ThesisPage"
+        },
+
+        "LibraryIndex" : {
+            "MenuName" : "Library Index",
+            "Contant" : "LibraryIndex"
+        }
+    },
+
+    "HumanResources" : {
+        "EducationPage" : "EducationPage",
+        "HumanResourcesIndex" : "HumanResourcesIndex",
+        "PersonalPositionAtDepartment" : "PersonalPositionAtDepartment",
+        "PersonaPage" : "PersonaPage",
+        "PositionPage" : "PositionPage",
+        "StudentPage" : "StudentPage",
+        "TeacherPage" : "TeacherPage"
+    } 
+}

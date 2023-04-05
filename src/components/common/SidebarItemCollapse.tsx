@@ -33,7 +33,7 @@ const SidebarItemCollapse = ({ item }: Props) => {
               backgroundColor: colorConfigs.sidebar.hoverBg
             },
             paddingY: "12px",
-            paddingX: "24px"
+            paddingX: "30px"
           }}
         >
           <ListItemIcon sx={{

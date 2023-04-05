@@ -1,0 +1,78 @@
+{
+    "mainPage": {
+        "title" : "KPI connect",
+        "HomePage" : "Домашня сторінка"
+    },
+
+    "LearningProcess": {
+        "MenuName":"Процес навчання",
+
+        "Mark" : {
+            "MenuName" : "Бал",
+            "Contant" : "Сторінка Балів"
+        },
+
+        "Group" : {
+            "MenuName" : "Група",
+            "Contant" : "Сторінка групи"
+        },
+
+        "Subject" : {
+            "MenuName" : "Тема",
+            "Contant" : "Сторінка теми"
+        },
+
+        "Syllabus" : {
+            "MenuName" : "Навчальний План",
+            "Contant" : "Сторінка Навчального Плану"
+        }
+    },
+
+    "Science": {
+        "MenuName":"Наука",
+
+        "ScientificProject" : {
+            "MenuName" : "Науковий проект",
+            "Contant" : "Сторінка Наукового Проекту"
+        },
+
+        "ScientificPublication" : {
+            "MenuName" : "Наукова Публікація",
+            "Contant" : "Сторінка Наукової публікації"
+        },
+
+        "ScientometricIndicators" : {
+            "MenuName" : "Наукометричні Показники",
+            "Contant" : "Сторінка Наукометричних Показань"
+        },
+
+        "PersonalScientometricIndicators" : {
+            "MenuName" : "Персональні Наукометричні Показники",
+            "Contant" : "Сторінка Персональних Наукометричних Показників"
+        }
+    },
+
+    "Library": {
+        "MenuName":"Бібліотека",
+
+        "Document" : {
+            "MenuName" : "Документ",
+            "Contant" : "Сторінка Документу"
+        },
+
+        "Thesis" : {
+            "MenuName" : "Дипломна робота",
+            "Contant" : "Сторінка Дипломної Роботи"
+        }
+    },
+
+    "HumanResources" : {
+        "EducationPage" : "Сторінка Освіти",
+        "HumanResourcesIndex" : "Індекс Людських Ресурсів",
+        "PersonalPositionAtDepartment" : "Особиста посада на кафедрі",
+        "PersonaPage" : "Сторінка «Персона».",
+        "PositionPage" : "Сторінка Позиції",
+        "StudentPage" : "Студентська сторінка",
+        "TeacherPage" : "Сторінка Вчителя"
+    }
+}
