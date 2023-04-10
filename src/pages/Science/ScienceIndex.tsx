@@ -6,7 +6,7 @@ type Props = {};
 const ScienceIndex = (props: Props) => {
   const { t } = useTranslation();
 
-  return <div>ScienceIndex</div>;
+  return <div>{t("page.ScienceIndexPage")}</div>;
 };
 
 export default ScienceIndex;
