@@ -4,7 +4,8 @@ import { useTranslation } from 'react-i18next';
 type Props = {};
 
 const ScienceIndex = (props: Props) => {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
+
   return <div>ScienceIndex</div>;
 };
 

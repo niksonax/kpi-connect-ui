@@ -5,7 +5,8 @@ import { useTranslation } from 'react-i18next';
 type Props = {};
 
 const ThesisPage = (props: Props) => {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
+
   return <div>{t("page.ThesisPage")}</div>;
 };
 
