@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import colorConfigs from "../../configs/colorConfigs";
 import { RootState } from "../../redux/store";
 import { RouteType } from "../../routes/config";
+import { useTranslation } from "react-i18next";
 
 type Props = {
   item: RouteType;
@@ -11,6 +12,7 @@ type Props = {
 
 const SidebarItem = ({ item }: Props) => {
   const { appState } = useSelector((state: RootState) => state.appState);
+  const { t } = useTranslation();
 
   return (
     item.sidebarProps && item.path ? (
@@ -31,7 +33,7 @@ const SidebarItem = ({ item }: Props) => {
         }}>
           {item.sidebarProps.icon && item.sidebarProps.icon}
         </ListItemIcon>
-        {item.sidebarProps.displayText}
+        {t(item.sidebarProps.textKey)}
       </ListItemButton>
     ) : null
   );

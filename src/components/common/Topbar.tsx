@@ -1,8 +1,11 @@
 import { AppBar, Toolbar, Typography } from "@mui/material";
 import colorConfigs from "../../configs/colorConfigs";
 import sizeConfigs from "../../configs/sizeConfigs";
+import { useTranslation } from "react-i18next";
 
 const Topbar = () => {
+  const { t } = useTranslation();
+
   return (
     <AppBar
       position="fixed"
@@ -16,7 +19,7 @@ const Topbar = () => {
     >
       <Toolbar>
         <Typography variant="h6" margin="auto">
-          KPI Connect
+          {t("title.mainTitle")}
         </Typography>
       </Toolbar>
     </AppBar>

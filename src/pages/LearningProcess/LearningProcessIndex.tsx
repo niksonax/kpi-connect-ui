@@ -1,9 +1,12 @@
 import React from "react";
+import { useTranslation } from 'react-i18next';
 
 type Props = {};
 
 const LearningProcessIndex = (props: Props) => {
-  return <div>LearningProcessIndex</div>;
+  const { t } = useTranslation();
+
+  return <div>{t("page.LearningProcessIndex")}</div>;
 };
 
 export default LearningProcessIndex;
