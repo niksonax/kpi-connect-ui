@@ -1,9 +1,12 @@
 import React from "react";
+import { useTranslation } from 'react-i18next';
 
 type Props = {};
 
 const StudentPage = (props: Props) => {
-  return <div>StudentPage</div>;
+  const { t } = useTranslation();
+
+  return <div>{t("HumanResources.StudentPage")}</div>;
 };
 
 export default StudentPage;

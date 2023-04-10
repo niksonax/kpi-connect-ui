@@ -31,7 +31,7 @@ const appRoutes: RouteType[] = [
     element: <LearningProcessLayout />,
     state: "learningProcess",
     sidebarProps: {
-      displayText: "Learning Process",
+      textKey: "menuName.LearningProcess",
       icon: <SchoolOutlinedIcon />,
     },
     child: [
@@ -45,7 +45,7 @@ const appRoutes: RouteType[] = [
         element: <MarkPage />,
         state: "learningProcess.mark",
         sidebarProps: {
-          displayText: "Mark",
+          textKey: "menuName.Mark",
         },
       },
       {
@@ -53,7 +53,7 @@ const appRoutes: RouteType[] = [
         element: <GroupPage />,
         state: "learningProcess.group",
         sidebarProps: {
-          displayText: "Group",
+          textKey: "menuName.Group",
         },
       },
       {
@@ -61,7 +61,7 @@ const appRoutes: RouteType[] = [
         element: <SubjectPage />,
         state: "learningProcess.subject",
         sidebarProps: {
-          displayText: "Subject",
+          textKey: "menuName.Subject",
         },
       },
       {
@@ -69,7 +69,7 @@ const appRoutes: RouteType[] = [
         element: <SyllabusPage />,
         state: "learningProcess.syllabus",
         sidebarProps: {
-          displayText: "Syllabus",
+          textKey: "menuName.Syllabus",
         },
       },
     ],
@@ -79,7 +79,7 @@ const appRoutes: RouteType[] = [
     element: <ScienceLayout />,
     state: "science",
     sidebarProps: {
-      displayText: "Science",
+      textKey: "menuName.Science",
       icon: <ScienceOutlinedIcon />,
     },
     child: [
@@ -93,7 +93,7 @@ const appRoutes: RouteType[] = [
         element: <ScientificProjectPage />,
         state: "science.scientificProject",
         sidebarProps: {
-          displayText: "Scientific Project",
+          textKey: "menuName.ScientificProject",
         },
       },
       {
@@ -101,7 +101,7 @@ const appRoutes: RouteType[] = [
         element: <ScientificPublicationPage />,
         state: "science.scientificPublication",
         sidebarProps: {
-          displayText: "Scientific Publication",
+          textKey: "menuName.ScientificPublication",
         },
       },
       {
@@ -109,7 +109,7 @@ const appRoutes: RouteType[] = [
         element: <ScientometricIndicatorsPage />,
         state: "science.scientometricIndicators",
         sidebarProps: {
-          displayText: "Scientometric Indicators",
+          textKey: "menuName.ScientometricIndicators",
         },
       },
       {
@@ -117,7 +117,7 @@ const appRoutes: RouteType[] = [
         element: <PersonalScientometricIndicatorsPage />,
         state: "science.personalScientometricIndicators",
         sidebarProps: {
-          displayText: "Personal Scientometric Indicators",
+          textKey: "menuName.PersonalScientometricIndicators",
         },
       },
     ],
@@ -127,7 +127,7 @@ const appRoutes: RouteType[] = [
     element: <LibraryLayout />,
     state: "library",
     sidebarProps: {
-      displayText: "Library",
+      textKey: "menuName.Library",
       icon: <LibraryBooksOutlinedIcon />,
     },
     child: [
@@ -141,7 +141,7 @@ const appRoutes: RouteType[] = [
         element: <DocumentPage />,
         state: "library.document",
         sidebarProps: {
-          displayText: "Document",
+          textKey: "menuName.Document",
         },
       },
       {
@@ -149,11 +149,12 @@ const appRoutes: RouteType[] = [
         element: <ThesisPage />,
         state: "library.thesis",
         sidebarProps: {
-          displayText: "Thesis",
+          textKey: "menuName.Thesis",
         },
       },
     ],
   },
 ];
+
 
 export default appRoutes;

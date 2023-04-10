@@ -1,0 +1,47 @@
+{
+    "title" : {
+        "mainTitle" : "KPI connect"
+    },
+
+    "page" : {
+      "HomePage": "Home Page",
+      "MarkPage": "Mark Page",
+      "GroupPage": "Group Page",
+      "SubjectPage": "Subject Page",
+      "SyllabusPage": "Syllabus Page",
+      "ScientificProjectPage": "Scientific Project Page",
+      "LearningProcessIndex": "Learning Process Index Page",
+      "ScientificPublicationPage": "Scientific Publication Page",
+      "ScientometricIndicatorsPage": "Scientometric Indicators Page",
+      "ScienceIndex": "Science Index Page",
+      "PersonalScientometricIndicatorsPage": "Personal Scientometric Indicators Page",
+      "DocumentPage": "Document Page",
+      "ThesisPage": "Thesis Page",
+      "LibraryIndex": "Library Index Page",
+      "EducationPage": "Education Page",
+      "HumanResourcesIndex": "Human Resources Index Page",
+      "PersonalPositionAtDepartment": "Personal Position At Department Page",
+      "PersonaPage": "Persona Page",
+      "PositionPage": "Position Page",
+      "StudentPage": "Student Page",
+      "TeacherPage": "Teacher Page"
+    },
+
+    "menuName" : {
+        "LearningProcess":"Learning Process",
+        "Mark" : "Mark",
+        "Group" : "Group",
+        "Subject" : "Subject",
+        "Syllabus" : "Syllabus",
+        "LearningProcessIndex" : "Learning Process Index",
+        "ScientificProject" : "Scientific Project",
+        "ScientificPublication" : "Scientific Publication",
+        "Science":"Science",
+        "ScientometricIndicators" : "Scientometric Indicators",
+        "PersonalScientometricIndicators" : "Personal Scientometric Indicators",
+        "Library":"Library",
+        "Document" : "Document",
+        "Thesis" : "Thesis",
+        "LibraryIndex" : "Library Index"
+    }
+}

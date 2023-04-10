@@ -7,7 +7,7 @@ export type RouteType = {
   path?: string,
   child?: RouteType[],
   sidebarProps?: {
-    displayText: string,
+    textKey: string,
     icon?: ReactNode;
   };
 };

@@ -1,0 +1,46 @@
+{
+    "title" : {
+        "mainTitle" : "KPI connect"
+    },
+
+    "page" : {
+        "HomePage" : "Домашня сторінка",
+        "MarkPage" : "Сторінка Балів",
+        "GroupPage" : "Сторінка групи",
+        "SubjectPage" : "Сторінка теми",
+        "SyllabusPage" : "Сторінка Навчального Плану",
+        "ScientificProjectPage" : "Сторінка Наукового Проекту",
+        "LearningProcessIndex" : "Індексна сторінка процесу навчання",
+        "ScientificPublicationPage" : "Сторінка Наукової публікації",
+        "ScientometricIndicatorsPage" : "Сторінка Наукометричних Показань",
+        "PersonalScientometricIndicatorsPage" : "Сторінка Персональних Наукометричних Показників",
+        "DocumentPage" : "Сторінка Документу",
+        "ThesisPage" : "Сторінка Дипломної Роботи",
+        "LibraryIndex" : "Сторінка покажчика бібліотеки",
+        "EducationPage" : "Сторінка Освіти",
+        "HumanResourcesIndex" : "Індекс Людських Ресурсів",
+        "PersonalPositionAtDepartment" : "Особиста посада на кафедрі",
+        "PersonaPage" : "Сторінка «Персона».",
+        "PositionPage" : "Сторінка Позиції",
+        "StudentPage" : "Студентська сторінка",
+        "TeacherPage" : "Сторінка Вчителя"
+    },
+
+    "menuName" : {
+        "LearningProcess":"Процес навчання",
+        "Mark" : "Бал",
+        "Group" : "Група",
+        "Subject" : "Тема",
+        "Syllabus" : "Навчальний План",
+        "LearningProcessIndex" : "Індекс процесу навчання",
+        "ScientificProject" : "Науковий проект",
+        "ScientificPublication" : "Наукова Публікація",
+        "Science":"Наука",
+        "ScientometricIndicators" : "Наукометричні Показники",
+        "PersonalScientometricIndicators" : "Персональні Наукометричні Показники",
+        "Library":"Бібліотека",
+        "Document" : "Документ",
+        "Thesis" : "Дипломна робота",
+        "LibraryIndex" : "Покажчик бібліотеки"
+    }
+}
