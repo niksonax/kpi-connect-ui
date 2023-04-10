@@ -5,7 +5,7 @@ type Props = {};
 
 const GroupPage = (props: Props) => {
   const { t, i18n } = useTranslation();
-  return <div>{t("LearningProcess.Group.Contant")}</div>;
+  return <div>{t("page.GroupPage")}</div>;
 };
 
 export default GroupPage;

@@ -1,72 +1,22 @@
 {
-    "mainPage": {
-        "title" : "KPI connect",
-        "HomePage" : "Домашня сторінка"
+    "title" : {
+        "mainTitle" : "KPI connect"
     },
 
-    "LearningProcess": {
-        "MenuName":"Процес навчання",
-
-        "Mark" : {
-            "MenuName" : "Бал",
-            "Contant" : "Сторінка Балів"
-        },
-
-        "Group" : {
-            "MenuName" : "Група",
-            "Contant" : "Сторінка групи"
-        },
-
-        "Subject" : {
-            "MenuName" : "Тема",
-            "Contant" : "Сторінка теми"
-        },
-
-        "Syllabus" : {
-            "MenuName" : "Навчальний План",
-            "Contant" : "Сторінка Навчального Плану"
-        }
-    },
-
-    "Science": {
-        "MenuName":"Наука",
-
-        "ScientificProject" : {
-            "MenuName" : "Науковий проект",
-            "Contant" : "Сторінка Наукового Проекту"
-        },
-
-        "ScientificPublication" : {
-            "MenuName" : "Наукова Публікація",
-            "Contant" : "Сторінка Наукової публікації"
-        },
-
-        "ScientometricIndicators" : {
-            "MenuName" : "Наукометричні Показники",
-            "Contant" : "Сторінка Наукометричних Показань"
-        },
-
-        "PersonalScientometricIndicators" : {
-            "MenuName" : "Персональні Наукометричні Показники",
-            "Contant" : "Сторінка Персональних Наукометричних Показників"
-        }
-    },
-
-    "Library": {
-        "MenuName":"Бібліотека",
-
-        "Document" : {
-            "MenuName" : "Документ",
-            "Contant" : "Сторінка Документу"
-        },
-
-        "Thesis" : {
-            "MenuName" : "Дипломна робота",
-            "Contant" : "Сторінка Дипломної Роботи"
-        }
-    },
-
-    "HumanResources" : {
+    "page" : {
+        "HomePage" : "Домашня сторінка",
+        "MarkPage" : "Сторінка Балів",
+        "GroupPage" : "Сторінка групи",
+        "SubjectPage" : "Сторінка теми",
+        "SyllabusPage" : "Сторінка Навчального Плану",
+        "ScientificProjectPage" : "Сторінка Наукового Проекту",
+        "LearningProcessIndex" : "Індексна сторінка процесу навчання",
+        "ScientificPublicationPage" : "Сторінка Наукової публікації",
+        "ScientometricIndicatorsPage" : "Сторінка Наукометричних Показань",
+        "PersonalScientometricIndicatorsPage" : "Сторінка Персональних Наукометричних Показників",
+        "DocumentPage" : "Сторінка Документу",
+        "ThesisPage" : "Сторінка Дипломної Роботи",
+        "LibraryIndex" : "Сторінка покажчика бібліотеки",
         "EducationPage" : "Сторінка Освіти",
         "HumanResourcesIndex" : "Індекс Людських Ресурсів",
         "PersonalPositionAtDepartment" : "Особиста посада на кафедрі",
@@ -74,5 +24,23 @@
         "PositionPage" : "Сторінка Позиції",
         "StudentPage" : "Студентська сторінка",
         "TeacherPage" : "Сторінка Вчителя"
+    },
+
+    "menuName" : {
+        "LearningProcess":"Процес навчання",
+        "Mark" : "Бал",
+        "Group" : "Група",
+        "Subject" : "Тема",
+        "Syllabus" : "Навчальний План",
+        "LearningProcessIndex" : "Індекс процесу навчання",
+        "ScientificProject" : "Науковий проект",
+        "ScientificPublication" : "Наукова Публікація",
+        "Science":"Наука",
+        "ScientometricIndicators" : "Наукометричні Показники",
+        "PersonalScientometricIndicators" : "Персональні Наукометричні Показники",
+        "Library":"Бібліотека",
+        "Document" : "Документ",
+        "Thesis" : "Дипломна робота",
+        "LibraryIndex" : "Покажчик бібліотеки"
     }
 }

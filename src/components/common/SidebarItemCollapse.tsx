@@ -7,6 +7,7 @@ import ExpandMoreOutlinedIcon from '@mui/icons-material/ExpandMoreOutlined';
 import SidebarItem from "./SidebarItem";
 import { useSelector } from "react-redux";
 import { RootState } from "../../redux/store";
+import { useTranslation } from "react-i18next";
 
 type Props = {
   item: RouteType;
@@ -14,6 +15,7 @@ type Props = {
 
 const SidebarItemCollapse = ({ item }: Props) => {
   const [open, setOpen] = useState(false);
+  const { t } = useTranslation();
 
   const { appState } = useSelector((state: RootState) => state.appState);
 
@@ -45,7 +47,7 @@ const SidebarItemCollapse = ({ item }: Props) => {
             disableTypography
             primary={
               <Typography>
-                {item.sidebarProps.displayText}
+                {t(item.sidebarProps.textKey)}
               </Typography>
             }
           />

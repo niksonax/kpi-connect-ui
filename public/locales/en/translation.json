@@ -1,87 +1,46 @@
 {
-    "mainPage": {
-        "title" : "KPI connect",
-        "HomePage" : "HomePage"
+    "title" : {
+        "mainTitle" : "KPI connect"
     },
 
-    "LearningProcess": {
-        "MenuName":"Learning Process",
-
-        "Mark" : {
-            "MenuName" : "Mark",
-            "Contant" : "MarkPage"
-        },
-
-        "Group" : {
-            "MenuName" : "Group",
-            "Contant" : "GroupPage"
-        },
-
-        "Subject" : {
-            "MenuName" : "Subject",
-            "Contant" : "SubjectPage"
-        },
-
-        "Syllabus" : {
-            "MenuName" : "Syllabus",
-            "Contant" : "SyllabusPage"
-        },
-
-        "LearningProcessIndex" : {
-            "MenuName" : "Learning Process Index",
-            "Contant" : "LearningProcessIndex"
-        }
+    "page" : {
+        "HomePage" : "Home Page",
+        "MarkPage" : "Mark Page",
+        "GroupPage" : "Group Page",
+        "SubjectPage" : "Subject Page",
+        "SyllabusPage" : "Syllabus Page",
+        "ScientificProjectPage" : "Scientific Project Page",
+        "LearningProcessIndex" : "Learning Process Index Page",
+        "ScientificPublicationPage" : "Scientific Publication Page",
+        "ScientometricIndicatorsPage" : "Scientometric Indicators Page",
+        "PersonalScientometricIndicatorsPage" : "Personal Scientometric Indicators Page",
+        "DocumentPage" : "Document Page",
+        "ThesisPage" : "Thesis Page",
+        "LibraryIndex" : "Library Index Page",
+        "EducationPage" : "Education Page",
+        "HumanResourcesIndex" : "Human Resources Index Page",
+        "PersonalPositionAtDepartment" : "Personal Position AtDepartment Page",
+        "PersonaPage" : "Persona Page",
+        "PositionPage" : "Position Page",
+        "StudentPage" : "Student Page",
+        "TeacherPage" : "Teacher Page"
     },
 
-    "Science": {
-        "MenuName":"Science",
-        "ScientificProject" : {
-            "MenuName" : "Scientific Project",
-            "Contant" : "ScientificProjectPage"
-        },
-
-        "ScientificPublication" : {
-            "MenuName" : "Scientific Publication",
-            "Contant" : "ScientificPublicationPage"
-        },
-
-        "ScientometricIndicators" : {
-            "MenuName" : "Scientometric Indicators",
-            "Contant" : "ScientometricIndicatorsPage"
-        },
-
-        "PersonalScientometricIndicators" : {
-            "MenuName" : "Personal Scientometric Indicators",
-            "Contant" : "PersonalScientometricIndicatorsPage"
-        }
-    },
-
-    "Library": {
-        "MenuName":"Library",
-
-        "Document" : {
-            "MenuName" : "Document",
-            "Contant" : "DocumentPage"
-        },
-
-        "Thesis" : {
-            "MenuName" : "Thesis",
-            "Contant" : "ThesisPage"
-        },
-
-        "LibraryIndex" : {
-            "MenuName" : "Library Index",
-            "Contant" : "LibraryIndex"
-        }
-    },
-
-    "HumanResources" : {
-        "EducationPage" : "EducationPage",
-        "HumanResourcesIndex" : "HumanResourcesIndex",
-        "PersonalPositionAtDepartment" : "PersonalPositionAtDepartment",
-        "PersonaPage" : "PersonaPage",
-        "PositionPage" : "PositionPage",
-        "StudentPage" : "StudentPage",
-        "TeacherPage" : "TeacherPage"
-    } 
+    "menuName" : {
+        "LearningProcess":"Learning Process",
+        "Mark" : "Mark",
+        "Group" : "Group",
+        "Subject" : "Subject",
+        "Syllabus" : "Syllabus",
+        "LearningProcessIndex" : "Learning Process Index",
+        "ScientificProject" : "Scientific Project",
+        "ScientificPublication" : "Scientific Publication",
+        "Science":"Science",
+        "ScientometricIndicators" : "Scientometric Indicators",
+        "PersonalScientometricIndicators" : "Personal Scientometric Indicators",
+        "Library":"Library",
+        "Document" : "Document",
+        "Thesis" : "Thesis",
+        "LibraryIndex" : "Library Index"
+    }
 }

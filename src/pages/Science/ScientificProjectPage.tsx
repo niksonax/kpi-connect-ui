@@ -5,7 +5,7 @@ type Props = {};
 
 const ScientificProjectPage = (props: Props) => {
   const { t, i18n } = useTranslation();
-  return <div>{t("Science.ScientificProject.Contant")}</div>;
+  return <div>{t("page.ScientificProjectPage")}</div>;
 };
 
 export default ScientificProjectPage;

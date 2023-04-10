@@ -8,10 +8,6 @@ const Topbar = () => {
 
   const { t, i18n } = useTranslation();
 
-  // const changeLanguage = (language:any) => {
-  //   i18n.changeLanguage(language);
-  // };
-
   return (
     <AppBar
       position="fixed"
@@ -25,7 +21,7 @@ const Topbar = () => {
     >
       <Toolbar>
         <Typography variant="h6" margin="auto">
-          {t("mainPage.title")}
+          {t("title.mainTitle")}
         </Typography>
       </Toolbar>
     </AppBar>

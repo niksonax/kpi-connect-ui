@@ -6,7 +6,7 @@ type Props = {};
 
 const LibraryIndex = (props: Props) => {
   const { t, i18n } = useTranslation();
-  return <div>{t("Library.LibraryIndex.Contant")}LibraryIndex</div>;
+  return <div>{t("page.LibraryIndexPage")}LibraryIndex</div>;
 };
 
 export default LibraryIndex;

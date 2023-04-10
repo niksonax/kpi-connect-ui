@@ -8,7 +8,7 @@ const HomePage = (props: Props) => {
   const { t, i18n } = useTranslation();
 
   return (
-    <div>{t("mainPage.HomePage")}</div>
+    <div>{t("page.HomePage")}</div>
   );
 };
 

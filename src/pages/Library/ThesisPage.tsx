@@ -6,7 +6,7 @@ type Props = {};
 
 const ThesisPage = (props: Props) => {
   const { t, i18n } = useTranslation();
-  return <div>{t("Library.Thesis.Contant")}</div>;
+  return <div>{t("page.ThesisPage")}</div>;
 };
 
 export default ThesisPage;

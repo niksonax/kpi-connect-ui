@@ -5,7 +5,7 @@ type Props = {};
 
 const SubjectPage = (props: Props) => {
   const { t, i18n } = useTranslation();
-  return <div>{t("LearningProcess.Subject.Contant")}</div>;
+  return <div>{t("page.SubjectPage")}</div>;
 };
 
 export default SubjectPage;

@@ -6,7 +6,7 @@ type Props = {};
 const MarkPage = (props: Props) => {
   const { t, i18n } = useTranslation();
   console.log(useTranslation);
-  return <div>{t("LearningProcess.Mark.Contant")}</div>;
+  return <div>{t("page.MarkPage")}</div>;
 };
 
 export default MarkPage;
